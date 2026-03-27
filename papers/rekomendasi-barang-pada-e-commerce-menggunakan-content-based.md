@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 4
 year_category: new
 tags: ["smart contract", "ethereum", "bitcoin", "e-commerce"]
+url: "https://pdfs.semanticscholar.org/3e86/601da5f3fccbae99effcad3fe171558107cc.pdf"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Content-based filtering
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[bitcoin]] [[e-commerce]] [[Smart contract (Solidity/Ethereum), Content-based filtering]]
+[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum), Content-based filtering]] [[bitcoin]] [[e-commerce]]

@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["decentralized", "scalability"]
+url: "https://arxiv.org/abs/1904.06441"
 ---
 
 ## Định nghĩa

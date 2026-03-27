@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 2
 year_category: mid
 tags: ["smart contract", "ethereum", "e-commerce", "security"]
+url: "https://arxiv.org/abs/2105.06974"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Bài báo mang tính khảo sát/phân tích lý thuyết, không có thực ngh
 Chưa cung cấp công cụ phát hiện tự động toàn diện cho tất cả loại lỗ hổng smart contract đã phân loại.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum)]] [[security]] [[e-commerce]]
+[[ethereum]] [[smart contract]] [[e-commerce]] [[Smart contract (Solidity/Ethereum)]] [[security]]

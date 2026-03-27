@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 1
 year_category: mid
 tags: ["decentralized", "stablecoin", "cryptocurrency"]
+url: "https://iaiai.org/journals/index.php/IJSKM/article/view/574"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Bài báo mang tính khảo sát/phân tích lý thuyết, không có thực ngh
 Chưa đề xuất cơ chế ổn định giá mới phù hợp hơn cho stablecoin trong điều kiện thị trường biến động mạnh.
 
 ## Liên kết
-[[cryptocurrency]] [[Blockchain phân tán]] [[stablecoin]] [[decentralized]]
+[[Blockchain phân tán]] [[stablecoin]] [[cryptocurrency]] [[decentralized]]

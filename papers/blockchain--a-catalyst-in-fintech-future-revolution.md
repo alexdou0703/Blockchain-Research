@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: new
 tags: ["payment gateway"]
+url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4285863"
 ---
 
 ## Định nghĩa

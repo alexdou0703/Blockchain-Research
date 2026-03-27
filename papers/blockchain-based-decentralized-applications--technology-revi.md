@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 1
 year_category: mid
 tags: ["decentralized"]
+url: "https://arxiv.org/abs/2003.07131"
 ---
 
 ## Định nghĩa

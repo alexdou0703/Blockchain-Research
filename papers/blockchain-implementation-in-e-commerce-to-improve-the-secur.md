@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: new
 tags: ["payment gateway", "ethereum", "bitcoin", "e-commerce", "security", "cryptocurrency"]
+url: "https://jsret.knpub.com/index.php/jrest/article/view/85"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Ethereum blockchain
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô (scalability) và chi phí giao dịch khi hệ thống đạt khối lượng giao dịch thực tế lớn.
 
 ## Liên kết
-[[ethereum]] [[cryptocurrency]] [[payment gateway]] [[bitcoin]] [[e-commerce]] [[security]] [[Ethereum blockchain]]
+[[cryptocurrency]] [[ethereum]] [[security]] [[bitcoin]] [[e-commerce]] [[payment gateway]] [[Ethereum blockchain]]

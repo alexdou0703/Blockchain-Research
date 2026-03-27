@@ -7,6 +7,7 @@ payment_layer: off-chain
 complexity: 3
 year_category: new
 tags: ["smart contract", "security", "decentralized", "IoT", "scalability"]
+url: "https://link.springer.com/article/10.1007/s11042-023-15634-0"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Giao thức off-chain
 Chưa đánh giá đầy đủ hiệu suất hệ thống khi có hàng triệu thiết bị IoT giao dịch đồng thời.
 
 ## Liên kết
-[[smart contract]] [[Smart contract (Solidity/Ethereum), Giao thức off-chain]] [[decentralized]] [[security]] [[scalability]] [[IoT]]
+[[IoT]] [[decentralized]] [[smart contract]] [[scalability]] [[Smart contract (Solidity/Ethereum), Giao thức off-chain]] [[security]]

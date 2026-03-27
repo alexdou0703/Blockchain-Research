@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["smart contract", "security", "decentralized", "scalability"]
+url: "https://ieeexplore.ieee.org/abstract/document/10316333/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa đánh giá đầy đủ về bảo mật trong trường hợp thiết bị ngoại tuyến bị đánh cắp hoặc giả mạo.
 
 ## Liên kết
-[[smart contract]] [[Smart contract (Solidity/Ethereum)]] [[decentralized]] [[security]] [[scalability]]
+[[decentralized]] [[smart contract]] [[scalability]] [[Smart contract (Solidity/Ethereum)]] [[security]]

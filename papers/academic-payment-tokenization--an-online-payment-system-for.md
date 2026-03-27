@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: new
 tags: ["payment gateway", "NFT", "consensus"]
+url: "https://www.sciencedirect.com/science/article/pii/S1877050923020951"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ NFT (Non-Fungible Token), Token ERC-20
 Chưa giải quyết vấn đề biến động giá token và tính chấp nhận rộng rãi của NFT trong thanh toán học thuật.
 
 ## Liên kết
-[[NFT (Non-Fungible Token), Token ERC-20]] [[NFT]] [[payment gateway]] [[consensus]]
+[[NFT]] [[consensus]] [[payment gateway]] [[NFT (Non-Fungible Token), Token ERC-20]]

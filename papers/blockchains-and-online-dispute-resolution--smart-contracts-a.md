@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 2
 year_category: old
 tags: ["smart contract", "ethereum", "e-commerce"]
+url: "https://heinonline.org/hol-cgi-bin/get_pdf.cgi?handle=hein.journals/scripted13&section=4"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa đề xuất cơ chế giải quyết tranh chấp khi bản thân smart contract có lỗi hoặc bị khai thác.
 
 ## Liên kết
-[[Smart contract (Solidity/Ethereum)]] [[ethereum]] [[e-commerce]] [[smart contract]]
+[[ethereum]] [[Smart contract (Solidity/Ethereum)]] [[e-commerce]] [[smart contract]]

@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: old
 tags: ["payment gateway", "smart contract"]
+url: "https://ieeexplore.ieee.org/abstract/document/8457889/"
 ---
 
 ## Định nghĩa

@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: mid
 tags: ["smart contract", "ethereum", "e-commerce", "security", "consensus"]
+url: "https://ieeexplore.ieee.org/abstract/document/10188532/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Cơ chế đồng thuận blockchain
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[consensus]] [[security]] [[e-commerce]] [[Smart contract (Solidity/Ethereum), Cơ chế đồng thuận blockchain]]
+[[Smart contract (Solidity/Ethereum), Cơ chế đồng thuận blockchain]] [[ethereum]] [[smart contract]] [[consensus]] [[e-commerce]] [[security]]

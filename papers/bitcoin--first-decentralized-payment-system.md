@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 1
 year_category: old
 tags: ["bitcoin", "decentralized", "cryptocurrency"]
+url: "https://www.academia.edu/download/46356338/30_ijecs.pdf"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Bitcoin blockchain
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô, chi phí giao dịch và bảo vệ quyền riêng tư trong hệ thống thanh toán phi tập trung thực tế.
 
 ## Liên kết
-[[decentralized]] [[bitcoin]] [[cryptocurrency]] [[Bitcoin blockchain]]
+[[bitcoin]] [[cryptocurrency]] [[Bitcoin blockchain]] [[decentralized]]

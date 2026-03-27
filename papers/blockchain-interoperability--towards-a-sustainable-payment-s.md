@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 3
 year_category: mid
 tags: ["bitcoin", "decentralized", "cryptocurrency", "interoperability"]
+url: "https://www.mdpi.com/2071-1050/14/2/913"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Bitcoin blockchain
 Chưa triển khai giao thức tương tác cụ thể và chứng minh tính bảo mật khi các blockchain có cơ chế đồng thuận khác nhau.
 
 ## Liên kết
-[[cryptocurrency]] [[decentralized]] [[bitcoin]] [[interoperability]] [[Bitcoin blockchain]]
+[[cryptocurrency]] [[interoperability]] [[bitcoin]] [[Bitcoin blockchain]] [[decentralized]]

@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: mid
 tags: ["decentralized", "privacy", "consensus"]
+url: "https://link.springer.com/chapter/10.1007/978-3-030-58951-6_29"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Cơ chế đồng thuận blockchain
 Chưa đánh giá chi phí tính toán và khả năng mở rộng khi số lượng giao dịch bảo mật tăng cao.
 
 ## Liên kết
-[[decentralized]] [[consensus]] [[privacy]] [[Cơ chế đồng thuận blockchain]]
+[[privacy]] [[consensus]] [[Cơ chế đồng thuận blockchain]] [[decentralized]]

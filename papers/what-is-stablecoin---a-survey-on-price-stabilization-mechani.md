@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 1
 year_category: old
 tags: ["decentralized", "stablecoin"]
+url: "https://ieeexplore.ieee.org/abstract/document/8992735/"
 ---
 
 ## Định nghĩa

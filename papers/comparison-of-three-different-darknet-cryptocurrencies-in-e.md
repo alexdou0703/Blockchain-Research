@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 2
 year_category: mid
 tags: ["smart contract", "ethereum", "e-commerce"]
+url: "https://www.worldscientific.com/doi/pdf/10.1142/11410#page=236"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa phân tích đầy đủ về rủi ro pháp lý và bảo mật khi sử dụng tiền mã hóa darknet trong thương mại điện tử hợp pháp.
 
 ## Liên kết
-[[Smart contract (Solidity/Ethereum)]] [[ethereum]] [[e-commerce]] [[smart contract]]
+[[ethereum]] [[Smart contract (Solidity/Ethereum)]] [[e-commerce]] [[smart contract]]

@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 3
 year_category: old
 tags: ["ethereum", "decentralized"]
+url: "https://www.exodus.com/assets/docs/zrx-whitepaper.pdf"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Token ERC-20
 Chưa giải quyết vấn đề front-running và manipulation giá trong giao thức trao đổi phi tập trung.
 
 ## Liên kết
-[[ethereum]] [[decentralized]] [[Token ERC-20]]
+[[ethereum]] [[Token ERC-20]] [[decentralized]]

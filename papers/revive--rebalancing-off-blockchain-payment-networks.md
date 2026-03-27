@@ -7,6 +7,7 @@ payment_layer: Layer-2
 complexity: 3
 year_category: old
 tags: ["bitcoin", "decentralized", "scalability", "Layer-2"]
+url: "https://dl.acm.org/doi/abs/10.1145/3133956.3134033"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Payment channel network
 Chưa giải quyết vấn đề lỗi Byzantine của các nút tham gia trong giao thức cân bằng lại kênh thanh toán.
 
 ## Liên kết
-[[Payment channel network]] [[Layer-2]] [[decentralized]] [[bitcoin]] [[scalability]]
+[[scalability]] [[bitcoin]] [[Layer-2]] [[Payment channel network]] [[decentralized]]

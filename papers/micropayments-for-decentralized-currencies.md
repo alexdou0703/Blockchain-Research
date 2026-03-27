@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["decentralized", "micropayment"]
+url: "https://dl.acm.org/doi/abs/10.1145/2810103.2813713"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa giải quyết vấn đề bảo mật khi miner tấn công giao thức micropayment xác suất.
 
 ## Liên kết
-[[micropayment]] [[Blockchain phân tán]] [[decentralized]]
+[[Blockchain phân tán]] [[micropayment]] [[decentralized]]

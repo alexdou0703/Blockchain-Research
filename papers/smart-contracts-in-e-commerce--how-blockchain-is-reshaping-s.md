@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce", "supply chain"]
+url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5193043"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum)]] [[e-commerce]] [[supply chain]]
+[[ethereum]] [[smart contract]] [[supply chain]] [[e-commerce]] [[Smart contract (Solidity/Ethereum)]]

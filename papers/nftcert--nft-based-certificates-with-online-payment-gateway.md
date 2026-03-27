@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: mid
 tags: ["payment gateway", "NFT", "cryptocurrency"]
+url: "https://ieeexplore.ieee.org/abstract/document/9680582/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ NFT (Non-Fungible Token)
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô (scalability) và chi phí giao dịch khi hệ thống đạt khối lượng giao dịch thực tế lớn.
 
 ## Liên kết
-[[NFT (Non-Fungible Token)]] [[NFT]] [[payment gateway]] [[cryptocurrency]]
+[[cryptocurrency]] [[NFT]] [[payment gateway]] [[NFT (Non-Fungible Token)]]

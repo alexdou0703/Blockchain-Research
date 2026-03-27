@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["security", "decentralized", "consensus"]
+url: "https://ieeexplore.ieee.org/abstract/document/8376948/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa giải quyết vấn đề hiệu suất khi số lượng thiết bị IoT tham gia mạng tăng nhanh.
 
 ## Liên kết
-[[Blockchain phân tán]] [[security]] [[decentralized]] [[consensus]]
+[[Blockchain phân tán]] [[consensus]] [[decentralized]] [[security]]

@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["payment gateway", "smart contract", "cryptocurrency"]
+url: "https://rebicte.org/index.php/rebicte/article/view/208"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô (scalability) và chi phí giao dịch khi hệ thống đạt khối lượng giao dịch thực tế lớn.
 
 ## Liên kết
-[[Smart contract (Solidity/Ethereum)]] [[payment gateway]] [[cryptocurrency]] [[smart contract]]
+[[cryptocurrency]] [[Smart contract (Solidity/Ethereum)]] [[payment gateway]] [[smart contract]]

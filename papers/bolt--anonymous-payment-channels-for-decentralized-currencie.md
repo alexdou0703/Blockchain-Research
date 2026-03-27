@@ -7,6 +7,7 @@ payment_layer: Layer-2
 complexity: 2
 year_category: old
 tags: ["decentralized", "privacy", "consensus", "Layer-2", "anonymity"]
+url: "https://dl.acm.org/doi/abs/10.1145/3133956.3134093"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Payment channel network, Token ERC-20
 Chưa triển khai thực tế đầy đủ trên mainnet và chưa đánh giá khả năng chống lại các tấn công định tuyến trong mạng lưới.
 
 ## Liên kết
-[[privacy]] [[anonymity]] [[Layer-2]] [[consensus]] [[decentralized]] [[Payment channel network, Token ERC-20]]
+[[anonymity]] [[consensus]] [[Payment channel network, Token ERC-20]] [[privacy]] [[Layer-2]] [[decentralized]]

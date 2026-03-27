@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["payment gateway", "ethereum", "consensus", "cryptocurrency"]
+url: "https://www.persistent.com/wp-content/uploads/2017/04/WP-Understanding-Blockchain-Consensus-Models.pdf"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Cơ chế đồng thuận blockchain
 Chưa đề xuất mô hình đồng thuận mới phù hợp hơn cho hệ thống thanh toán hiệu suất cao.
 
 ## Liên kết
-[[ethereum]] [[cryptocurrency]] [[payment gateway]] [[consensus]] [[Cơ chế đồng thuận blockchain]]
+[[cryptocurrency]] [[ethereum]] [[consensus]] [[Cơ chế đồng thuận blockchain]] [[payment gateway]]

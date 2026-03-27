@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["decentralized", "privacy"]
+url: "https://ieeexplore.ieee.org/abstract/document/8457854/"
 ---
 
 ## Định nghĩa

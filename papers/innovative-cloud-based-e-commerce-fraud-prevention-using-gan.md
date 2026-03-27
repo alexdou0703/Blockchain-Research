@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 4
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce", "security"]
+url: "https://ieeexplore.ieee.org/abstract/document/11158048/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), GAN (Generative Adversarial Network)
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum), GAN (Generative Adversarial Network)]] [[security]] [[e-commerce]]
+[[ethereum]] [[Smart contract (Solidity/Ethereum), GAN (Generative Adversarial Network)]] [[smart contract]] [[e-commerce]] [[security]]

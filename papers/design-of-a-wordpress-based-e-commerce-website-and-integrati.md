@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 1
 year_category: new
 tags: ["payment gateway", "e-commerce", "cryptocurrency"]
+url: "http://jutif.if.unsoed.ac.id/index.php/jurnal/article/view/2067"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô (scalability) và chi phí giao dịch khi hệ thống đạt khối lượng giao dịch thực tế lớn.
 
 ## Liên kết
-[[Blockchain phân tán]] [[payment gateway]] [[cryptocurrency]] [[e-commerce]]
+[[Blockchain phân tán]] [[cryptocurrency]] [[e-commerce]] [[payment gateway]]

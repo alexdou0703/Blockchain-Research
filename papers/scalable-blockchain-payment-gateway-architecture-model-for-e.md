@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 3
 year_category: new
 tags: ["payment gateway", "scalability", "consensus"]
+url: "https://www.multiresearchjournal.com/admin/uploads/archives/archive-1763975488.pdf"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa có đánh giá thực nghiệm đầy đủ về hiệu suất kiến trúc trong điều kiện tải cao thực tế doanh nghiệp.
 
 ## Liên kết
-[[Blockchain phân tán]] [[payment gateway]] [[scalability]] [[consensus]]
+[[Blockchain phân tán]] [[consensus]] [[payment gateway]] [[scalability]]

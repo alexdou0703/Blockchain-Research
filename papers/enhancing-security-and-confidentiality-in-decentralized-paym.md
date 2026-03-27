@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: new
 tags: ["security", "decentralized", "privacy"]
+url: "https://abbdm.net/index.php/Journal/article/view/119"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô, chi phí giao dịch và bảo vệ quyền riêng tư trong hệ thống thanh toán phi tập trung thực tế.
 
 ## Liên kết
-[[Blockchain phân tán]] [[security]] [[privacy]] [[decentralized]]
+[[Blockchain phân tán]] [[privacy]] [[decentralized]] [[security]]

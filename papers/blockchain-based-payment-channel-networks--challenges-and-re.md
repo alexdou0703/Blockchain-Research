@@ -7,6 +7,7 @@ payment_layer: Layer-2
 complexity: 3
 year_category: mid
 tags: ["decentralized", "consensus", "Layer-2"]
+url: "https://ieeexplore.ieee.org/abstract/document/9300150/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Payment channel network
 Chưa giải quyết đầy đủ vấn đề định tuyến tối ưu và bảo vệ quyền riêng tư trong mạng lưới kênh thanh toán lớn.
 
 ## Liên kết
-[[Layer-2]] [[decentralized]] [[Payment channel network]] [[consensus]]
+[[Layer-2]] [[Payment channel network]] [[consensus]] [[decentralized]]

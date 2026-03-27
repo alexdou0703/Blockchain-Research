@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce", "security"]
+url: "https://www.mdpi.com/0718-1876/20/2/73"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa kiểm tra khả năng mở rộng của phương pháp khi áp dụng cho smart contract phức tạp với nhiều trạng thái.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum)]] [[security]] [[e-commerce]]
+[[ethereum]] [[smart contract]] [[e-commerce]] [[Smart contract (Solidity/Ethereum)]] [[security]]

@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce"]
+url: "https://docta.ucm.es/entities/publication/a5b41018-0569-4c8d-9f27-a32fc7c84c8a"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Smart contract Escrow
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[e-commerce]] [[Smart contract (Solidity/Ethereum), Smart contract Escrow]] [[smart contract]]
+[[smart contract]] [[ethereum]] [[e-commerce]] [[Smart contract (Solidity/Ethereum), Smart contract Escrow]]

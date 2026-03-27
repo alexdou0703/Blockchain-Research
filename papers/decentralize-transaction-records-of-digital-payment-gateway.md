@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 3
 year_category: new
 tags: ["payment gateway", "ethereum", "decentralized"]
+url: "https://www.sciencedirect.com/science/article/pii/S1877050924011219"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ IPFS (phân tán file), DApp (Decentralized Application)
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô (scalability) và chi phí giao dịch khi hệ thống đạt khối lượng giao dịch thực tế lớn.
 
 ## Liên kết
-[[ethereum]] [[payment gateway]] [[decentralized]] [[IPFS (phân tán file), DApp (Decentralized Application)]]
+[[decentralized]] [[ethereum]] [[payment gateway]] [[IPFS (phân tán file), DApp (Decentralized Application)]]

@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce", "consensus", "reputation"]
+url: "https://ieeexplore.ieee.org/abstract/document/10122540/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Verifiable Credentials (W3C), Hệ thống d
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[reputation]] [[smart contract]] [[consensus]] [[Smart contract (Solidity/Ethereum), Verifiable Credentials (W3C), Hệ thống danh tiếng blockchain]] [[e-commerce]]
+[[ethereum]] [[smart contract]] [[reputation]] [[consensus]] [[e-commerce]] [[Smart contract (Solidity/Ethereum), Verifiable Credentials (W3C), Hệ thống danh tiếng blockchain]]

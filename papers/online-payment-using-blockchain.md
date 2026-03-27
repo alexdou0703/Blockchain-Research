@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: mid
 tags: ["payment gateway"]
+url: "https://www.itm-conferences.org/articles/itmconf/abs/2020/02/itmconf_icacc2020_03007/itmconf_icacc2020_03007.html"
 ---
 
 ## Định nghĩa

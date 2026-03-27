@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 2
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce", "decentralized", "IoT"]
+url: "https://ieeexplore.ieee.org/abstract/document/10114049/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Token ERC-20, DApp (Decentralized Applicatio
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum), Token ERC-20, DApp (Decentralized Application)]] [[decentralized]] [[e-commerce]] [[IoT]]
+[[Smart contract (Solidity/Ethereum), Token ERC-20, DApp (Decentralized Application)]] [[IoT]] [[ethereum]] [[smart contract]] [[e-commerce]] [[decentralized]]

@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["decentralized", "consensus"]
+url: "https://dl.acm.org/doi/abs/10.1145/3318041.3355463"
 ---
 
 ## Định nghĩa

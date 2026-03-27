@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["payment gateway", "IoT"]
+url: "https://www.sciencedirect.com/science/article/pii/S1877050916322190"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa có triển khai thực tế và đánh giá hiệu suất cho ứng dụng IoT và chia sẻ kinh tế quy mô lớn.
 
 ## Liên kết
-[[Blockchain phân tán]] [[payment gateway]] [[IoT]]
+[[Blockchain phân tán]] [[IoT]] [[payment gateway]]

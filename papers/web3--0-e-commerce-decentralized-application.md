@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: mid
 tags: ["smart contract", "ethereum", "e-commerce", "decentralized"]
+url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4268681"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), DApp (Decentralized Application)
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[Smart contract (Solidity/Ethereum), DApp (Decentralized Application)]] [[smart contract]] [[decentralized]] [[e-commerce]]
+[[ethereum]] [[Smart contract (Solidity/Ethereum), DApp (Decentralized Application)]] [[smart contract]] [[e-commerce]] [[decentralized]]

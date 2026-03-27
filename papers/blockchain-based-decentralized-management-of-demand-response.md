@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["decentralized"]
+url: "https://www.mdpi.com/1424-8220/18/1/162"
 ---
 
 ## Định nghĩa

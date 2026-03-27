@@ -2,7 +2,7 @@
 
 ## Papers liên quan
 ```dataview
-TABLE year, method, complexity, research_gap
+TABLE year, method, complexity, research_gap, url AS "Link"
 FROM "papers"
 WHERE contains(tags, "Ethereum blockchain") OR contains(method, "Ethereum blockchain")
 SORT year DESC

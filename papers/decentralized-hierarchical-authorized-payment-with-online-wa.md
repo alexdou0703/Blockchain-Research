@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["decentralized", "DeFi", "cryptocurrency"]
+url: "https://link.springer.com/chapter/10.1007/978-3-030-23597-0_29"
 ---
 
 ## Định nghĩa

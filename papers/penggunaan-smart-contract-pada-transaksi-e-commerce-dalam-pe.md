@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 2
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce"]
+url: "https://ejournal.uhb.ac.id/index.php/inconcreto/article/view/1018"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa đề xuất khung pháp lý cụ thể để điều chỉnh và công nhận smart contract trong hệ thống luật dân sự Indonesia.
 
 ## Liên kết
-[[Smart contract (Solidity/Ethereum)]] [[ethereum]] [[e-commerce]] [[smart contract]]
+[[ethereum]] [[Smart contract (Solidity/Ethereum)]] [[e-commerce]] [[smart contract]]

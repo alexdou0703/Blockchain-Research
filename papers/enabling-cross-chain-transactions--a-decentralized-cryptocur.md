@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 3
 year_category: mid
 tags: ["decentralized", "cryptocurrency", "interoperability"]
+url: "https://ieeexplore.ieee.org/abstract/document/9478888/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa đảm bảo tính nguyên tử giao dịch xuyên chuỗi khi một bên từ chối hoàn thành sau khi nhận tài sản.
 
 ## Liên kết
-[[Blockchain phân tán]] [[interoperability]] [[cryptocurrency]] [[decentralized]]
+[[Blockchain phân tán]] [[cryptocurrency]] [[interoperability]] [[decentralized]]

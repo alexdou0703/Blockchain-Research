@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["payment gateway", "decentralized"]
+url: "https://www.allcryptowhitepapers.com/wp-content/uploads/2022/10/Graft.pdf"
 ---
 
 ## Định nghĩa

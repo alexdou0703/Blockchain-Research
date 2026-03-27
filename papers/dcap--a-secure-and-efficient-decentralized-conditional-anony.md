@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: mid
 tags: ["security", "decentralized", "DeFi", "privacy", "anonymity"]
+url: "https://ieeexplore.ieee.org/abstract/document/8970310/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa đánh giá khả năng chống lại tấn công đồng mưu giữa người thanh toán và người nhận để lách cơ chế điều kiện ẩn danh.
 
 ## Liên kết
-[[privacy]] [[anonymity]] [[Blockchain phân tán]] [[decentralized]] [[security]] [[DeFi]]
+[[Blockchain phân tán]] [[anonymity]] [[DeFi]] [[security]] [[privacy]] [[decentralized]]

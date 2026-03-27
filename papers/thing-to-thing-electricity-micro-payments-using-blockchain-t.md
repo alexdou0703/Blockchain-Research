@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["bitcoin", "decentralized", "micropayment"]
+url: "https://ieeexplore.ieee.org/abstract/document/8016254/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Bitcoin blockchain
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô, chi phí giao dịch và bảo vệ quyền riêng tư trong hệ thống thanh toán phi tập trung thực tế.
 
 ## Liên kết
-[[micropayment]] [[decentralized]] [[bitcoin]] [[Bitcoin blockchain]]
+[[bitcoin]] [[micropayment]] [[Bitcoin blockchain]] [[decentralized]]

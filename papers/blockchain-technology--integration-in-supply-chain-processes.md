@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: mid
 tags: ["payment gateway", "supply chain"]
+url: "https://www.econstor.eu/handle/10419/228920"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô (scalability) và chi phí giao dịch khi hệ thống đạt khối lượng giao dịch thực tế lớn.
 
 ## Liên kết
-[[supply chain]] [[Blockchain phân tán]] [[payment gateway]]
+[[Blockchain phân tán]] [[payment gateway]] [[supply chain]]

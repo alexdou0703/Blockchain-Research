@@ -2,7 +2,7 @@
 
 ## Papers liên quan
 ```dataview
-TABLE year, method, complexity, research_gap
+TABLE year, method, complexity, research_gap, url AS "Link"
 FROM "papers"
 WHERE contains(tags, "reputation") OR contains(method, "reputation")
 SORT year DESC

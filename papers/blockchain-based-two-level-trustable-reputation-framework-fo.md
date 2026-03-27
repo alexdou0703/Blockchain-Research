@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce", "security", "reputation"]
+url: "https://www.nature.com/articles/s41598-026-44032-3"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Hệ thống danh tiếng blockchain
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[reputation]] [[smart contract]] [[security]] [[e-commerce]] [[Smart contract (Solidity/Ethereum), Hệ thống danh tiếng blockchain]]
+[[ethereum]] [[smart contract]] [[reputation]] [[Smart contract (Solidity/Ethereum), Hệ thống danh tiếng blockchain]] [[e-commerce]] [[security]]

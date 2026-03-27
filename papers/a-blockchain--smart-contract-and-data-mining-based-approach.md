@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: mid
 tags: ["smart contract", "ethereum", "e-commerce", "consensus"]
+url: "https://www.tandfonline.com/doi/abs/10.1080/01969722.2021.2018545"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Khai phá dữ liệu
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[Smart contract (Solidity/Ethereum), Khai phá dữ liệu]] [[smart contract]] [[consensus]] [[e-commerce]]
+[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum), Khai phá dữ liệu]] [[consensus]] [[e-commerce]]

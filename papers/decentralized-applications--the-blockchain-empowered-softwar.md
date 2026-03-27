@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["decentralized", "consensus", "cryptocurrency"]
+url: "https://ieeexplore.ieee.org/abstract/document/8466786/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ DApp (Decentralized Application)
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô, chi phí giao dịch và bảo vệ quyền riêng tư trong hệ thống thanh toán phi tập trung thực tế.
 
 ## Liên kết
-[[DApp (Decentralized Application)]] [[decentralized]] [[consensus]] [[cryptocurrency]]
+[[cryptocurrency]] [[DApp (Decentralized Application)]] [[consensus]] [[decentralized]]

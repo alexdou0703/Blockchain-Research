@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: new
 tags: ["ethereum", "decentralized"]
+url: "https://www.etasr.com/index.php/ETASR/article/view/8582"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Ethereum blockchain
 Chưa đánh giá bảo mật giao dịch khi thiết bị bị tấn công vật lý trong vùng kết nối kém.
 
 ## Liên kết
-[[Ethereum blockchain]] [[ethereum]] [[decentralized]]
+[[ethereum]] [[decentralized]] [[Ethereum blockchain]]

@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 1
 year_category: mid
 tags: ["security", "decentralized"]
+url: "http://printo.2promojournal.com/id/eprint/131/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô, chi phí giao dịch và bảo vệ quyền riêng tư trong hệ thống thanh toán phi tập trung thực tế.
 
 ## Liên kết
-[[Blockchain phân tán]] [[security]] [[decentralized]]
+[[Blockchain phân tán]] [[decentralized]] [[security]]

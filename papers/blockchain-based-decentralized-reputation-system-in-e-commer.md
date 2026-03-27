@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: mid
 tags: ["smart contract", "ethereum", "e-commerce", "decentralized", "reputation"]
+url: "https://www.sciencedirect.com/science/article/pii/S0167739X21001850"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum), Hệ thống danh tiếng blockchain
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[reputation]] [[smart contract]] [[decentralized]] [[e-commerce]] [[Smart contract (Solidity/Ethereum), Hệ thống danh tiếng blockchain]]
+[[ethereum]] [[smart contract]] [[reputation]] [[Smart contract (Solidity/Ethereum), Hệ thống danh tiếng blockchain]] [[e-commerce]] [[decentralized]]

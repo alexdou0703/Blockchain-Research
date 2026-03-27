@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: old
 tags: ["payment gateway", "ethereum", "consensus"]
+url: "https://ieeexplore.ieee.org/abstract/document/8661611/"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Ethereum blockchain
 Chưa giải quyết vấn đề bảo mật khi nút mining bị tấn công trong môi trường kết nối không ổn định.
 
 ## Liên kết
-[[Ethereum blockchain]] [[ethereum]] [[payment gateway]] [[consensus]]
+[[ethereum]] [[consensus]] [[payment gateway]] [[Ethereum blockchain]]

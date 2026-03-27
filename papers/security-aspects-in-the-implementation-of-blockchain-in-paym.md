@@ -7,6 +7,7 @@ payment_layer: không rõ
 complexity: 2
 year_category: new
 tags: ["payment gateway", "security", "decentralized"]
+url: "https://injei.sci-thoth.com/index.php/journal/article/view/13"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Blockchain phân tán
 Chưa đề xuất giải pháp triển khai cụ thể để khắc phục các lỗ hổng bảo mật đã xác định trong bối cảnh Ecuador.
 
 ## Liên kết
-[[security]] [[Blockchain phân tán]] [[payment gateway]] [[decentralized]]
+[[Blockchain phân tán]] [[decentralized]] [[payment gateway]] [[security]]

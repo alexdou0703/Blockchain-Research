@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: new
 tags: ["smart contract", "ethereum", "e-commerce", "security", "decentralized"]
+url: "https://www.e3s-conferences.org/articles/e3sconf/abs/2023/106/e3sconf_icegc2023_00026/e3sconf_icegc2023_00026.html"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa giải quyết vấn đề chi phí gas cao và tốc độ xử lý thấp khi triển khai smart contract ở quy mô thương mại điện tử lớn.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum)]] [[decentralized]] [[security]] [[e-commerce]]
+[[ethereum]] [[decentralized]] [[smart contract]] [[e-commerce]] [[Smart contract (Solidity/Ethereum)]] [[security]]

@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 3
 year_category: mid
 tags: ["smart contract", "ethereum", "decentralized", "DeFi"]
+url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3843844"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa giải quyết đầy đủ vấn đề mở rộng quy mô, chi phí giao dịch và bảo vệ quyền riêng tư trong hệ thống thanh toán phi tập trung thực tế.
 
 ## Liên kết
-[[ethereum]] [[smart contract]] [[Smart contract (Solidity/Ethereum)]] [[decentralized]] [[DeFi]]
+[[ethereum]] [[smart contract]] [[DeFi]] [[Smart contract (Solidity/Ethereum)]] [[decentralized]]

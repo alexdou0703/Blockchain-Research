@@ -7,6 +7,7 @@ payment_layer: Layer-1
 complexity: 2
 year_category: old
 tags: ["smart contract", "ethereum", "e-commerce"]
+url: "https://www.sciencedirect.com/science/article/pii/S0267364919300147"
 ---
 
 ## Định nghĩa
@@ -22,4 +23,4 @@ Smart contract (Solidity/Ethereum)
 Chưa đề xuất khung pháp lý cụ thể để điều chỉnh smart contract trong thương mại điện tử theo luật EU.
 
 ## Liên kết
-[[Smart contract (Solidity/Ethereum)]] [[ethereum]] [[e-commerce]] [[smart contract]]
+[[ethereum]] [[Smart contract (Solidity/Ethereum)]] [[e-commerce]] [[smart contract]]
