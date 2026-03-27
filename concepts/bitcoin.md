@@ -1,0 +1,17 @@
+# bitcoin
+
+## Papers liên quan
+```dataview
+TABLE year, method, complexity, research_gap
+FROM "papers"
+WHERE contains(tags, "bitcoin") OR contains(method, "bitcoin")
+SORT year DESC
+```
+
+## Thống kê
+```dataview
+TABLE length(rows) AS "Tổng papers"
+FROM "papers"
+WHERE contains(tags, "bitcoin") OR contains(method, "bitcoin")
+GROUP BY year_category
+```

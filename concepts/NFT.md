@@ -1,0 +1,17 @@
+# NFT
+
+## Papers liên quan
+```dataview
+TABLE year, method, complexity, research_gap
+FROM "papers"
+WHERE contains(tags, "NFT") OR contains(method, "NFT")
+SORT year DESC
+```
+
+## Thống kê
+```dataview
+TABLE length(rows) AS "Tổng papers"
+FROM "papers"
+WHERE contains(tags, "NFT") OR contains(method, "NFT")
+GROUP BY year_category
+```

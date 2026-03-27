@@ -1,0 +1,17 @@
+# scalability
+
+## Papers liên quan
+```dataview
+TABLE year, method, complexity, research_gap
+FROM "papers"
+WHERE contains(tags, "scalability") OR contains(method, "scalability")
+SORT year DESC
+```
+
+## Thống kê
+```dataview
+TABLE length(rows) AS "Tổng papers"
+FROM "papers"
+WHERE contains(tags, "scalability") OR contains(method, "scalability")
+GROUP BY year_category
+```

@@ -1,0 +1,25 @@
+---
+title: "Blockchain technology: Integration in supply chain processes"
+year: 2020
+method: Blockchain phân tán
+blockchain_type: không rõ
+payment_layer: không rõ
+complexity: 2
+year_category: mid
+tags: ["payment gateway", "supply chain"]
+---
+
+## Định nghĩa
+Đề xuất mô hình tích hợp blockchain vào quy trình chuỗi cung ứng, bao gồm giải pháp cổng thanh toán blockchain trong quản lý tài chính doanh nghiệp.
+
+## Phương pháp
+Blockchain phân tán
+
+## Đánh giá
+Đánh giá qua case study thực tế, kiểm tra tính khả thi và hiệu quả trong môi trường sản xuất.
+
+## Research Gap
+Chưa giải quyết đầy đủ vấn đề mở rộng quy mô (scalability) và chi phí giao dịch khi hệ thống đạt khối lượng giao dịch thực tế lớn.
+
+## Liên kết
+[[supply chain]] [[Blockchain phân tán]] [[payment gateway]]

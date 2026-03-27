@@ -1,0 +1,16 @@
+
+.graph-view.color-fill {
+  color: #1e1e2e;
+}
+
+.graph-view.color-line {
+  color: #4a4a6a;
+}
+
+.graph-view.color-fill-highlight {
+  color: #f38ba8;
+}
+
+.graph-view.color-text {
+  color: #cdd6f4;
+}

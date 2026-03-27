@@ -1,0 +1,17 @@
+# Smart contract  Solidity Ethereum   Khai phá dữ liệu
+
+## Papers liên quan
+```dataview
+TABLE year, method, complexity, research_gap
+FROM "papers"
+WHERE contains(tags, "Smart contract  Solidity Ethereum   Khai phá dữ liệu") OR contains(method, "Smart contract  Solidity Ethereum   Khai phá dữ liệu")
+SORT year DESC
+```
+
+## Thống kê
+```dataview
+TABLE length(rows) AS "Tổng papers"
+FROM "papers"
+WHERE contains(tags, "Smart contract  Solidity Ethereum   Khai phá dữ liệu") OR contains(method, "Smart contract  Solidity Ethereum   Khai phá dữ liệu")
+GROUP BY year_category
+```
